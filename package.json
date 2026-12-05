@@ -1,0 +1,1 @@
+{"description":"LAST LIGHT MULTIPLAYER - a browser game on a robot island. Single player, 2-6 player rooms with a 4-letter code, Online World for 3 players, text chat, voice calls, and username/password accounts that save your game.","engines":{"node":">=18"},"name":"last-light-multiplayer","private":true,"scripts":{"start":"node server.js"},"type":"module","version":"1.0.0"}
